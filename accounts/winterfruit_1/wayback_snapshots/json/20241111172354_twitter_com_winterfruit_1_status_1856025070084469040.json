@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1837114188046684161",
+    "conversation_id": "1855995108568797635",
+    "created_at": "2024-11-11T17:23:54.000Z",
+    "edit_controls": {
+      "editable_until": "2024-11-11T18:23:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1856025070084469040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1797808410433560576",
+          "start": 0,
+          "username": "Chocolate4096"
+        },
+        {
+          "end": 30,
+          "id": "1753596776253165568",
+          "start": 15,
+          "username": "Radio_Portales"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1856025070084469040",
+    "in_reply_to_user_id": "1797808410433560576",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1856003021551091806",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chocolate4096 @Radio_Portales 我嫉妒你们"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1856003021551091806].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1856003021551091806",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.twitter.com/2/problems/not-authorized-for-resource",
+      "value": "1856003021551091806"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1837114188046684161",
+        "conversation_id": "1855995108568797635",
+        "created_at": "2024-11-11T17:23:54.000Z",
+        "edit_controls": {
+          "editable_until": "2024-11-11T18:23:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1856025070084469040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1797808410433560576",
+              "start": 0,
+              "username": "Chocolate4096"
+            },
+            {
+              "end": 30,
+              "id": "1753596776253165568",
+              "start": 15,
+              "username": "Radio_Portales"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1856025070084469040",
+        "in_reply_to_user_id": "1797808410433560576",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1856003021551091806",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chocolate4096 @Radio_Portales 我嫉妒你们"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2024-09-20T12:59:07.000Z",
+        "description": "我是我",
+        "id": "1837114188046684161",
+        "name": "winit",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1855366222684270592/rIL17nSJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 226,
+          "like_count": 3390,
+          "listed_count": 0,
+          "tweet_count": 874
+        },
+        "username": "winterfruit_1",
+        "verified": false
+      },
+      {
+        "created_at": "2024-06-04T01:52:47.000Z",
+        "description": "斯毛派，极左上，保守社会主义，人类中心主义者，极端生产主义，暴力革命派，支持LGBT平权，攻击性极强（会零帧起手直接骂人）。新生的社会主义政权必须用威权手段才能够立足，阶级斗争要年年讲月月讲日日讲，一切触及不到阶级的所谓革命必然失败，反自反修，反右翼支黑，谢绝一切左派幼稚病与纯文化左翼，反以反美反北约。有意见可以拉黑",
+        "id": "1797808410433560576",
+        "name": "吴德（剿灭神棍版）",
+        "pinned_tweet_id": "1832480062320603604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1842407513611997184/mthvrUru_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 369,
+          "following_count": 746,
+          "like_count": 9646,
+          "listed_count": 2,
+          "tweet_count": 3345
+        },
+        "username": "Chocolate4096",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-03T01:50:36.000Z",
+        "description": "Chinese student/＃Nafo /friend🤝：@Fiammetta1453 /teacher👉:@Ave_Mujika /my pleasure🥳@Roblox_1212 /lover:提尔皮茨🥰“我吹过你吹过的海风，听过你听过的炮声”/1941の季春",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 21,
+                "start": 16,
+                "tag": "Nafo"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 45,
+                "start": 31,
+                "username": "Fiammetta1453"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "Ave_Mujika"
+              },
+              {
+                "end": 93,
+                "start": 81,
+                "username": "Roblox_1212"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nafo-ofan.org",
+                "end": 23,
+                "expanded_url": "Https://nafo-ofan.org",
+                "start": 0,
+                "url": "https://t.co/MsG4Pjpw14"
+              }
+            ]
+          }
+        },
+        "id": "1753596776253165568",
+        "location": "China",
+        "name": "为君扶病上高台",
+        "pinned_tweet_id": "1840270143475356073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1855454596522758144/6b5PscrJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 331,
+          "following_count": 428,
+          "like_count": 2237,
+          "listed_count": 1,
+          "tweet_count": 1015
+        },
+        "url": "https://t.co/MsG4Pjpw14",
+        "username": "Radio_Portales",
+        "verified": false
+      }
+    ]
+  }
+}
